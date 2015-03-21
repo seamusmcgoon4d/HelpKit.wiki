@@ -26,7 +26,7 @@ void testFunction(void* data, size_t size)
 ````
 If the interviewer asked for more error checking or wanted it to be faster, add a more complicated solution here. Something that would take more time to figure out.
 
-## Solution #3 (Best)
+# Solution #3 (Best)
 ````c++
 void testFunction(void* data, size_t size)
 {
