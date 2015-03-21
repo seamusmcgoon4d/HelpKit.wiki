@@ -1,5 +1,7 @@
 Welcome to the HelpKit wiki! This will be a base template for what our questions and answers will look like. Be sure to put a good quick description of the question in the title of your page.
 
+**If you need help making a question page, click edit on this page and copy the formatting**
+
 # Question
 ````c++
 void testFunction(void* data, size_t size);
