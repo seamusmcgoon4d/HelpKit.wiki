@@ -1,0 +1,1 @@
+Hello everyone, this will be the collection of our interview questions. This page is meant to help each other out so when we get common questions we can already have a good idea of what answer should be given.
