@@ -5,3 +5,9 @@ Information
 ---
 General Coding Questions
 * [[Implement memmove]]
+
+---
+Graphics Questions
+
+---
+Networking Questions
