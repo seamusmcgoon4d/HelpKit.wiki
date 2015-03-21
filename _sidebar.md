@@ -1,7 +1,6 @@
 Information
 * [[Home]]
 * [[Template Question]]
-
-
-Questions
+---
+General Coding Questions
 * [[Implement memmove]]
