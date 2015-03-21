@@ -1,6 +1,4 @@
-# Implement memmove
-
-## Question
+# Question
 ````c++
 void memmove(void* source, void* destination, size_t size);
 ````
