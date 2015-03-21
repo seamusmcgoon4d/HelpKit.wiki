@@ -1,6 +1,6 @@
 Information
 
-  [[Template|Template Question]]
+[[Template Question]]
 
 Questions
 
