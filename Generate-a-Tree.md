@@ -43,10 +43,10 @@ First define your binary tree class
 ```` C++  
 class binTree
 {
+  public:
   binTree(){}
   int Insert(int parentKey, int childKey);
 
-  public:
   class node
   {
     public:
