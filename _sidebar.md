@@ -7,11 +7,11 @@ General Coding Questions
 * [[Implement memmove]]    
 * [[Generate a Tree]]
 * [[Link Children]]
-* [[Not Called by Rand]]
 
 ---
 Design Questions
 * [[To Upload or Not]]
+* [[Not Called by Rand]]
 
 ---
 Graphics Questions
