@@ -61,7 +61,10 @@ void AddSiblings(node* pRoot)
       break;
 
     if(current == nullptr)
+    {
       q.push(nullptr);
+      continue;
+    }
 
     current->sibling = q.front();
     if(current->left)
