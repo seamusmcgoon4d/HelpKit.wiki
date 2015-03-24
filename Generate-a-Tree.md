@@ -20,7 +20,7 @@ Insert(2, 6) //ERROR
 
 
 Generates a tree like this
-
+````
 .....1  
 ..../  
 ...2   
@@ -28,7 +28,7 @@ Generates a tree like this
 .5   3  
 ..../  
 ...4  
-
+````
 
 
 
