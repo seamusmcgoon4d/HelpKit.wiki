@@ -10,6 +10,10 @@ General Coding Questions
 * [[Not Called by Rand]]
 
 ---
+Design Questions
+* [[To Upload or Not]]
+
+---
 Graphics Questions
 
 ---
