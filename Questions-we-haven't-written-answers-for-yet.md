@@ -33,7 +33,7 @@ The answer I gave talked about having the algorithm divide the problem in half, 
 
 * What's an example for when/why you'd use a queue or a stack? That is, examples for when you'd use one instead of the other, or what is a usage example for each one.
 
-* How would you calculate INT_MAX? (If you wanted to find the numerical value without looking it up.
+* How would you calculate INT_MAX? (If you wanted to find the numerical value without looking it up).
 ```
 Ints are 4 bytes.
 Each byte is 8 bits:
