@@ -20,3 +20,34 @@ output: [head ptr] -> [1] -> [6] -> [8]
 [head ptr] -> [node] -> [node] -> [node] -|
 ```
 
+* Write functions that calculate fibonacci. Write a function that calculates it iteratively and one that calculates it recursively.
+```
+Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, ...
+Each number is the sum of the previous two numbers in the sequence.
+```
+
+* Why are recursive functions used? That is, why would you choose to write a function recursively as opposed to iteratively, or why would a recursive function be used at all?
+```
+The answer I gave talked about having the algorithm divide the problem in half, then those halves in half and so on. Divide and Conquer type of technique.
+```
+
+* What's an example for when/why you'd use a queue or a stack? That is, examples for when you'd use one instead of the other, or what is a usage example for each one.
+
+* How would you calculate INT_MAX? (If you wanted to find the numerical value without looking it up.
+```
+Ints are 4 bytes.
+Each byte is 8 bits:
+1 byte = _ _ _ _  _ _ _ _ (0's or 1's)
+
+INT_MAX:
+ v (sign bit)
+ 0111 1111 1111 1111 1111 1111 1111 1111
+|         |         |         |          |
+  1 byte    1 byte     1 byte    1 byte
+
+INT_MAX = 2^32
+
+We can split exponents up:
+2^31 = 2^10 * 2^10 * 2^10 * 2^1
+     = 1024 * 1024 * 1024 * 2 = 2,147,483,648 (minus 1 for sign bit) = 2,147,483,647
+```
