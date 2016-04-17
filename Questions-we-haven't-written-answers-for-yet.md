@@ -11,4 +11,12 @@ output: [head ptr] -> [1] -> [6] -> [8]
 (because 123 + 45 = 168)
 ```
 
+* Write function that detects if linked list has a loop in it:
+
+```
+               ---------------------------
+               |                          |
+               v                          |
+[head ptr] -> [node] -> [node] -> [node] -|
+```
 
