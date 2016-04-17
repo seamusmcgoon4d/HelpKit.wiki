@@ -45,7 +45,7 @@ INT_MAX:
 |         |         |         |          |
   1 byte    1 byte     1 byte    1 byte
 
-INT_MAX = 2^32
+INT_MAX = 2^31
 
 We can split exponents up:
 2^31 = 2^10 * 2^10 * 2^10 * 2^1
