@@ -15,6 +15,10 @@ Design Questions
 * [[Not Called by Rand]]
 
 ---
+Maths
+* [[Division]]
+
+---
 Graphics Questions
 
 ---
