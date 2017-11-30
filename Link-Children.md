@@ -78,3 +78,6 @@ void AddSiblings(node* pRoot)
 So that is one solution to the problem.  
 There is another that doesn't use the queue.
 
+VARIANT
+
+Alternate the direction that the rows link.
