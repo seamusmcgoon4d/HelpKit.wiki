@@ -12,7 +12,7 @@ If the input lists are already reversed (or you're allowed to reverse them) then
 
 https://www.geeksforgeeks.org/add-two-numbers-represented-by-linked-lists/
 
-````c++
+```` c++
 struct Node
 {
     int data;
@@ -97,7 +97,7 @@ If forward order is expected rather than reverse order, then another solution is
 
 https://www.geeksforgeeks.org/sum-of-two-linked-lists/
 
-````c++
+```` c++
 // A linked List Node
 struct Node
 {
@@ -276,7 +276,7 @@ Convert the lists to ints, then back to a list
 
 This assumes the lists have a size limit that won't cause memory concerns. Perhaps return a null node if the sum would exceed the size limit for the returned list.
 
-````c++
+```` c++
 struct node
 {
     int val;
@@ -362,7 +362,7 @@ Approach:
 - Else just create a new Node with sum.
 - Add the newly created node to the result linked list with the help of newHead.
 
-````java
+```` java
 package LinkedList.AddLL;
 
 /**
